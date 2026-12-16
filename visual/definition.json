@@ -1,0 +1,46 @@
+{
+  "id": "com.clodhub.sound-cues",
+  "name": "Sound cues",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/sound-cues",
+  "version": "0.12.0",
+  "ports": [
+    {
+      "id": "preferences",
+      "name": "Preferences",
+      "direction": "input",
+      "kind": "interface",
+      "type": "com.clodhub/preferences",
+      "version": "1.0.0",
+      "required": true,
+      "cardinality": "one"
+    },
+    {
+      "id": "sound-cues",
+      "name": "Sound cues",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/sound-cues",
+      "version": "1.0.0"
+    }
+  ],
+  "settings": [
+    {
+      "id": "soundManifest",
+      "name": "Soundmanifest",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "sounds"
+    },
+    {
+      "id": "defaultMuted",
+      "name": "Defaultmuted",
+      "type": "boolean",
+      "required": false,
+      "secret": false,
+      "default": false
+    }
+  ]
+}
